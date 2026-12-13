@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="StudentCalculator:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/StudentCalculator_jar</output-path>
+    <root id="archive" name="StudentCalculator.jar">
+      <element id="module-output" name="StudentCalculator" />
+    </root>
+  </artifact>
+</component>
